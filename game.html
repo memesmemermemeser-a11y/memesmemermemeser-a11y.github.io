@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wash My Pibble</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="hud"><span id="name"></span><div class="bar" id="bar"><i id="fill"></i></div><span id="liters">2.0 L</span><button class="icon" id="mute" aria-label="Toggle sound">🔊</button></div>
+<div class="stage" id="stage"><img class="pibble" id="pibble" alt="Pibble"></div>
+<div class="tools">
+  <button class="btn tool on" data-tool="soap">🧼 Jabon</button>
+  <button class="btn tool" data-tool="water">💧 Agua</button>
+</div>
+<p>Aplica jabón sobre la mancha y luego enjuágala. Mantén presionado y arrastra para lavar. El agua solo fluye mientras mantienes presionado.</p>
+<div class="cursor" id="cursor"></div>
+<div class="overlay" id="overlay"><h2 id="otitle"></h2><div id="otext"></div></div>
+<script src="js/levels.js"></script><script src="js/audio.js"></script><script src="js/game.js"></script>
+</body></html>
