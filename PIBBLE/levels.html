@@ -1,7 +1,0 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Escoge un pibble</title><link rel="stylesheet" href="css/style.css"></head>
-<body><h1>Escoge un Pibble</h1><div class="grid" id="grid"></div><a class="btn" href="index.html">⬅</a>
-<script src="js/levels.js"></script>
-<script>
-document.getElementById("grid").innerHTML = LEVELS.map(l =>
-  `<a class="level" href="game.html?level=${encodeURIComponent(l.id)}"><img src="${l.image}" alt="">${l.name}</a>`).join("");
-</script></body></html>
